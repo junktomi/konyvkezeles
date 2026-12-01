@@ -1,0 +1,9 @@
+body {
+  background-color: #f4f5f7;
+}
+
+.book-card {
+  border-width: 0;
+  border-top-width: 8px;
+  border-style: solid;
+}

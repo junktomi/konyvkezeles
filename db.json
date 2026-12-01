@@ -1,0 +1,10 @@
+{
+  "books": [
+    { "id": 1, "title": "A Gyűrűk Ura", "author": "J. R. R. Tolkien", "year": 1954, "category": "Fantasy", "isAvailable": true, "rating": 10, "coverColor": "#2e7d32" },
+    { "id": 2, "title": "Alapítvány", "author": "Isaac Asimov", "year": 1951, "category": "Sci-fi", "isAvailable": false, "rating": 9, "coverColor": "#1565c0" },
+    { "id": 3, "title": "Az Orient expressz", "author": "Agatha Christie", "year": 1934, "category": "Krimi", "isAvailable": true, "rating": 8, "coverColor": "#6a1b9a" },
+    { "id": 4, "title": "Egri csillagok", "author": "Gárdonyi Géza", "year": 1899, "category": "Történelmi", "isAvailable": true, "rating": 7, "coverColor": "#c62828" },
+    { "id": 5, "title": "Dűne", "author": "Frank Herbert", "year": 1965, "category": "Sci-fi", "isAvailable": true, "rating": 9, "coverColor": "#ef6c00" },
+    { "id": 6, "title": "A sötét torony", "author": "Stephen King", "year": 1982, "category": "Fantasy", "isAvailable": false, "rating": 6, "coverColor": "#37474f" }
+  ]
+}
